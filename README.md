@@ -1,2 +1,2 @@
-# fun
-fun,deadpixeltests.org
+# main_self
+https://www.gogosssing.xyz/
